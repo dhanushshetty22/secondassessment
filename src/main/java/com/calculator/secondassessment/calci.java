@@ -1,3 +1,4 @@
+// Testing automatic CI pipeline
 package com.calculator.secondassessment;
 
 public class calci {
